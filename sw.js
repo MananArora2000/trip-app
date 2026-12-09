@@ -1,5 +1,5 @@
 // Our trips service worker: app shell cache-first (refreshed in background), encrypted docs (d/*.webp = AES-GCM ciphertext, not real images) cache-first forever.
-const CACHE = 'trip-f9b175e49d';
+const CACHE = 'trip-b703d2d227';
 const DOCS = 'trip-docs-v1';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 // cache:'reload' so a new version never picks up a stale copy from the browser's HTTP cache (GitHub Pages sends max-age=600)
